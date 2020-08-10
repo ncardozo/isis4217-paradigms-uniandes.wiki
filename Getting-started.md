@@ -36,6 +36,10 @@ Emacs"`
 #### Online
 You may want to use the web version of the IDE https://www.tutorialspoint.com/compile_mozart-oz_online.php or https://www.jdoodle.com/compile-oz-mozart-online/
 
+#### VSCode
+
+Alternatively, you may install the vscode-oz package for visual studio code
+
 ### Basic commands
 
 * `Ctrl . + e` -> Display the Emulator
@@ -62,3 +66,7 @@ Prolog is used for the logic programming section of the course
 
 #### Online
 You may also use the web IDE at: [https://swish.swi-prolog.org](https://swish.swi-prolog.org)
+
+#### VSCode
+
+Alternatively, you may install the prolog package for visual studio code
